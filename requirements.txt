@@ -1,0 +1,18 @@
+# Dependências do projeto - Classificador de Dados Pessoais
+# Python 3.9+
+
+# Processamento de linguagem natural (NLP)
+spacy>=3.4.0,<4.0.0
+
+# Modelo de idioma português para spaCy
+# Instale separadamente com: python -m spacy download pt_core_news_sm
+# Ou use: python -m spacy download pt_core_news_lg (modelo maior, mais preciso)
+
+# Bibliotecas padrão do Python (não precisam ser instaladas):
+# - csv (built-in)
+# - re (built-in)
+# - argparse (built-in)
+# - sys (built-in)
+# - os (built-in)
+# - pathlib (built-in)
+# - typing (built-in)
